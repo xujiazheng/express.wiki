@@ -58,15 +58,17 @@ class ReactComponent {
 
 > React16有没有用过hooks，什么原理，有哪些优化和注意事项
 
-主要阐述hooks的一些原理和注意事项，百度一下就可以了，比如useMemo去做组件缓存。
+hooks原理看这一篇 ：https://zhuanlan.zhihu.com/p/51356920
+hooks优化： 比如useEffect中注意注销注册的事件，useMemo去做组件缓存。
 
 > 讲述js的事件循环
 
-平时说的js事件循环比较浅，基本就是宏任务和微任务的却别，可以从nodejs的事件循环说起，nodejs的事件循环会处理6类宏任务，讲述其步骤，然后阐述微任务的执行时机就好了。
+平时说的js事件循环比较浅，基本就是宏任务和微任务的区别，可以从nodejs的事件循环说起，nodejs的事件循环会处理6类宏任务，讲述其步骤，然后阐述微任务的执行时机。
+参考nodejs事件循环。
 
 > Promise相关的知识
 
-Promise相关的知识都要熟记，不需要准备，如果不熟，再加把劲学习
+Promise相关的知识都要熟记，不需要准备，如果不熟，再加把劲学习。
 
 > es5如何实现es6的const特性
 
@@ -74,23 +76,23 @@ Promise相关的知识都要熟记，不需要准备，如果不熟，再加把�
 
 > 问一些es6的一些api
 
-比如Map和Set；async/await；之类的用法
+比如Map和Set；async/await 之类的用法。
 
 > 如果你用过vue，大概率会问React和vue的区别
 
-没有标准答案，自己总结一下就行了。
+没有标准答案，自己总结一下就。
 
-> http1.1 和http2.0的却别
+> http1.1 和http2.0的区别
 
-百度看一下介绍就好了，可能会问到http3.0的内容
+头部压缩、二进制传输、多路复用等，可能会问到http3.0的内容
 
 > webpack的优化点
 
-比如公共代码提取，happypack，dllplugin等，看一下文档背一下。
+比如公共代码提取，happypack，dllplugin、loader缓存等。
 
 > webpack的loader和plugin的区别
-
-看一下文档，还可能问如何开发一个loader和plugin，就把各自规范的结构说一下
+两者的简介可以看这一篇： https://www.jianshu.com/p/77781dbbff97
+还可能问如何开发一个loader和plugin
 
 
 ## 字节三面100%考题：
