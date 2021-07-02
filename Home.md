@@ -36,7 +36,21 @@
 
 > React的setState是同步还是异步？
 
-既有同步也有异步，不同情况结果不同，这个看一下博客了解一下就可以了。他还可能深入问，原理是什么，也可以往上看一下。
+既有同步也有异步，在react的生命周期下，是异步执行的，会将多次setState合并一次进行update，在异步任务中的setState是同步的，每次setState将会更新一次组件。
+```javascript
+class ReactComponent {
+  componentDidMount(){
+    // 异步，执行一次更新
+    this.setState({count: 1})
+    this.setState({count: 2})
+    setTimeout(() => {
+        // 同步， 执行2次更新
+        this.setState({count: 3})
+        this.setState({count: 4})
+    })
+  }
+}
+```
 
 > React16做了哪些优化
 
